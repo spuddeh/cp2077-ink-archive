@@ -536,8 +536,7 @@ for (const k of Object.keys(buckets)) buckets[k].sort();
 
 // An entry whose path hash never resolved against the community hash list is named
 // "<hash>.bin" and no extension filter can see it. Open each one by its bare hash, read
-// the root chunk class, and take every ink-family resource found. Two exist in 2.31:
-// an inkanim and an inkwidget, both in basegame_4_gamedata, referenced by nothing.
+// the root chunk class, and take every ink-family resource found.
 const ROOT_CLASS_TO_EXT = {
     inkWidgetLibraryResource: 'inkwidget',
     inkanimAnimationLibraryResource: 'inkanim',

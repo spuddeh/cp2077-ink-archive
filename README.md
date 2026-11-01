@@ -10,20 +10,20 @@ fits together, or checking what the game ships.
 
 | Kind | Files | Chunks | What it is |
 | --- | --- | --- | --- |
-| `inkwidget` | 1,670 | 781,136 | Widget libraries: every widget tree, controller binding and property manager |
-| `inkanim` | 720 | 297,909 | Animation libraries: every sequence, interpolator and event |
-| `inkatlas` | 1,253 | - | Texture atlases: named parts and their rectangles |
-| `inkstyle` | 203 | - | Style sheets: theme properties and their values |
-| `inkcharcustomization` | 4 | 2,136 | Character creator option sets |
+| `inkwidget` | 1,701 | 801,870 | Widget libraries: every widget tree, controller binding and property manager |
+| `inkanim` | 734 | 300,667 | Animation libraries: every sequence, interpolator and event |
+| `inkatlas` | 1,355 | - | Texture atlases: named parts and their rectangles |
+| `inkstyle` | 208 | - | Style sheets: theme properties and their values |
+| `inkcharcustomization` | 4 | 3,588 | Character creator option sets |
 | `inkhud` | 16 | - | HUD composition |
 | `inkfontfamily` | 19 | - | Font families |
 | `inkshapecollection` | 10 | - | Vector shapes |
-| `credits` | 4 | - | Credits screens (`inkCreditsResource`) |
+| `credits` | 13 | - | Credits screens (`inkCreditsResource`) |
 | `charcustpreset`, `ccstate` | 8 | - | Character creator presets (`gameuiCharacterCustomization*Preset`) |
 | `inklayers`, `inktypography`, `inkmenu`, `inkfullscreencomposition`, `inkenginesettings`, `inkgamesettings` | 8 | - | Layer definitions, type scale, menu and settings resources |
 
-3,915 resources, 1,081,184 chunks, 1,101 distinct classes. Base game and Phantom
-Liberty, game version 2.31. `source` records the path namespace (`base\` or `ep1\`).
+4,076 resources, 1,106,128 chunks, 1,177 distinct classes. Base game and Phantom
+Liberty, game version 2.5. `source` records the path namespace (`base\` or `ep1\`).
 One path, `yaiba_showroom_website.inkwidget`, is provided by both a base and an EP1
 archive; the two copies parse identically, and the dump carries the one the game
 resolves to.
@@ -34,12 +34,10 @@ not say "ink": `credits` (`inkCreditsResource`), `ccstate` and `charcustpreset` 
 character creator presets). `inkWidgetBrushResource` has no registered extension at all
 and is covered by the hash sweep below.
 
-**Files whose path hash never resolved are swept too.** 174 of the game's 583,798
-archive entries have no known path; the generator opens each by its bare hash and reads
-the root class. Two are ink resources - an animation library
-(`840968453105948297.inkanim`) and a widget library (`10823073814826382310.inkwidget`),
-both in `basegame_4_gamedata`, referenced by nothing - and both are in the dump, named
-by their hash and marked `unresolvedPath`.
+**Files whose path hash never resolved are swept too.** The generator opens every
+archive entry with no known path by its bare hash and reads the root class, and an ink
+resource found that way is kept, named by its hash and marked `unresolvedPath`. In game
+2.5 four entries have no known path and none of them is an ink resource.
 
 ## The encoding
 
@@ -64,13 +62,13 @@ transformations:
 Each transformation is verified during generation, per resource:
 
 - **Leaf check** - every leaf value of the original survives, with its type, storage
-  and JSON type, as a multiset comparison. 3,915 of 3,915 pass.
+  and JSON type, as a multiset comparison. 4,076 of 4,076 pass.
 - **Structural check** - the original and the encoding are compared position by
-  position: 3,913 by full expansion, and the two perk screens - whose shared subtrees
+  position: 4,074 by full expansion, and the two perk screens - whose shared subtrees
   make expansion exceed 300 million tokens - by an iterative graph hash on the same
   scope labels the encoder assigns. 0 mismatches.
 - **Default round trip** - stripping then restoring defaults reproduces the encoding
-  byte for byte on all 3,915, and `build.py` checks its own restore against the shipped
+  byte for byte on all 4,076, and `build.py` checks its own restore against the shipped
   records on every build.
 - **Standing asserts** - every reference resolves to a chunk (the engine's null handle
   `-1` is the counted exception), every root record is a typed object, and the parts of
@@ -100,7 +98,7 @@ parse. What that parse itself does not surface, no downstream check can recover:
   part of WolvenKit's JSON, and chunks unreachable from the root graph or buffers
   referenced by no chunk are dropped by its reader. None of that is widget data, but it
   is in the bytes and not here.
-- The parts of the document outside `RootChunk` are constant across all 3,915 resources
+- The parts of the document outside `RootChunk` are constant across all 4,076 resources
   (`Version` 195, `BuildVersion` 0, `EmbeddedFiles` empty) and are therefore not
   stored; the generator warns if a future game patch changes that.
 

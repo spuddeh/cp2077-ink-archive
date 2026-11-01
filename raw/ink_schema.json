@@ -19,104 +19,6 @@
    "storage": "string"
   }
  },
- "inkImageWidget": {
-  "externalDynamicTexture": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "name": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "state": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "DepotPath": {
-   "varies": [
-    {
-     "type": "ResourcePath",
-     "storage": "string"
-    },
-    {
-     "type": "ResourcePath",
-     "storage": "uint64"
-    }
-   ]
-  },
-  "texturePart": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkPropertyBinding": {
-  "propertyName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "stylePath": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkCanvasWidget": {
-  "name": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "state": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkMaskEffect": {
-  "effectName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkTextWidget": {
-  "DepotPath": {
-   "type": "ResourcePath",
-   "storage": "string"
-  },
-  "fontStyle": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "name": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "state": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "textIdKey": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkStyleResourceWrapper": {
-  "DepotPath": {
-   "varies": [
-    {
-     "type": "ResourcePath",
-     "storage": "string"
-    },
-    {
-     "type": "ResourcePath",
-     "storage": "uint64"
-    }
-   ]
-  }
- },
- "inkWidgetBackendData": {
-  "boundLibraryItemName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
  "inkanimPlaybackOptions": {
   "fromMarker": {
    "type": "CName",
@@ -159,6 +61,46 @@
    "storage": "string"
   }
  },
+ "inkImageWidget": {
+  "externalDynamicTexture": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "name": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "state": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "DepotPath": {
+   "varies": [
+    {
+     "type": "ResourcePath",
+     "storage": "string"
+    },
+    {
+     "type": "ResourcePath",
+     "storage": "uint64"
+    }
+   ]
+  },
+  "texturePart": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "inkCanvasWidget": {
+  "name": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "state": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "inkBlackwallEffect": {
   "effectName": {
    "type": "CName",
@@ -171,6 +113,38 @@
    "storage": "string"
   },
   "state": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "inkTextWidget": {
+  "DepotPath": {
+   "type": "ResourcePath",
+   "storage": "string"
+  },
+  "fontStyle": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "name": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "state": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "textIdKey": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "inkPropertyBinding": {
+  "propertyName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "stylePath": {
    "type": "CName",
    "storage": "string"
   }
@@ -205,6 +179,20 @@
   "state": {
    "type": "CName",
    "storage": "string"
+  }
+ },
+ "inkStyleResourceWrapper": {
+  "DepotPath": {
+   "varies": [
+    {
+     "type": "ResourcePath",
+     "storage": "string"
+    },
+    {
+     "type": "ResourcePath",
+     "storage": "uint64"
+    }
+   ]
   }
  },
  "animationPlayer": {
@@ -273,6 +261,12 @@
    "storage": "string"
   },
   "onStartLoop": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "inkWidgetBackendData": {
+  "boundLibraryItemName": {
    "type": "CName",
    "storage": "string"
   }
@@ -621,6 +615,18 @@
    "storage": "uint64"
   }
  },
+ "inkButtonController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "characterCreationBodyMorphOptionSelectorButton": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "inkUniformGridWidget": {
   "name": {
    "type": "CName",
@@ -670,12 +676,6 @@
   }
  },
  "LootingListItemController": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkButtonController": {
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
@@ -1022,6 +1022,12 @@
   }
  },
  "inkLinearWipeEffect": {
+  "effectName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "inkMaskEffect": {
   "effectName": {
    "type": "CName",
    "storage": "string"
@@ -2020,6 +2026,10 @@
   }
  },
  "CraftingGarmentItemPreviewGameController": {
+  "animName": {
+   "type": "CName",
+   "storage": "string"
+  },
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
@@ -2159,6 +2169,12 @@
    "storage": "string"
   }
  },
+ "gameuiLoadUISendModInfoToUpdateCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "gameuiDeathMenuGameController": {
   "audioMetadataName": {
    "type": "CName",
@@ -2204,12 +2220,6 @@
   }
  },
  "DlcDescriptionController": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "characterCreationBodyMorphOptionSelectorButton": {
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
@@ -2395,6 +2405,20 @@
    "storage": "string"
   }
  },
+ "EmporiumPopupGameController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  },
+  "introAnimationName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "EngagementScreenGameController": {
   "audioMetadataName": {
    "type": "CName",
@@ -2501,6 +2525,154 @@
    "storage": "uint64"
   }
  },
+ "GlamdocSelectorController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "GlamdocInventoryController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "GlamdocScreenAnimationController": {
+  "animName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "GlamDocGameController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  },
+  "introAnimation": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "previewSceneName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "CyberwarePreviewSettings": {
+  "apperanceCameraLocation": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "femaleColorCustomizationCameraLocation": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "maleColorCustomizationCameraLocation": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "CyberwareCustomizationPersistentData": {
+  "brandDataID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  },
+  "switcherName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "CyberwareInventoryMiniGrid": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "onRealeaseCallbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "inkRadialWipeEffect": {
+  "effectName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "GlamdocInventoryItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "RipperdocCwPreviewItemController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiTutorialArea": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "bracketID": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "RipperdocPerkController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "RipperdocShardController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "RipperdocNewMeterBar": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiGlamdocPuppetPreviewGameController": {
+  "animName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "cameraRef": {
+   "type": "NodeRef",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  },
+  "sceneName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "inkBoxBlurEffect": {
+  "effectName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "gameuiHackingMinigameGameController": {
   "audioMetadataName": {
    "type": "CName",
@@ -2521,16 +2693,6 @@
  },
  "gameuiTrapTooltipDisplayer": {
   "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "gameuiTutorialArea": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "bracketID": {
    "type": "CName",
    "storage": "string"
   }
@@ -2975,6 +3137,10 @@
   "elementRecordID": {
    "type": "TweakDBID",
    "storage": "uint64"
+  },
+  "glamdocCustomizationFact": {
+   "type": "CName",
+   "storage": "string"
   }
  },
  "MoneyLabelController": {
@@ -3166,6 +3332,10 @@
   }
  },
  "gameuiInventoryPuppetPreviewGameController": {
+  "animName": {
+   "type": "CName",
+   "storage": "string"
+  },
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
@@ -3187,12 +3357,6 @@
    "storage": "uint64"
   },
   "sceneName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkBoxBlurEffect": {
-  "effectName": {
    "type": "CName",
    "storage": "string"
   }
@@ -3575,16 +3739,284 @@
    "storage": "string"
   }
  },
- "MarketingConsentPopupController": {
-  "aceptAllAnimationName": {
+ "GogContainerController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "LoadListGroup": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
    "type": "CName",
    "storage": "string"
   },
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
+  }
+ },
+ "ModMenuFilterDrawer": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModFilterCategoryItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModsMenuColorsNames": {
+  "activeBlueName": {
+   "type": "CName",
+   "storage": "string"
   },
-  "declineAllAnimationName": {
+  "activeRedName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "darkBlueName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "darkGreyName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "darkRedName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "darkerBlueName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "darkerGreyName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "darkerRedName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "faintBlueName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "faintRedName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "frameColor": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "fullScreenSecondaryBackground3Name": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "fullscreenPrimaryBackgroundDarkName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "fullscreenRedDarkBackgroundName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "greyName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "mediumRedName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "mildBlueName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "mildRedName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "mildYellowName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "panelDarkGreyName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "panelDarkRedName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "panelDarkYellowName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "panelDarkerGreyName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "panelDarkestGreyName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "redName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "sortBackgroundColor": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "supBlueName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "yellowName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModFilterCategoryFolder": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModFilterExceptionItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModFilterExceptionFolder": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModReloadingPopupController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "ModioGalleryFullPreview": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "GalleryArrowController": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModioTermsPopupController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "HiddenManagerTabItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "HiddenModManager": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "HiddenModItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "HiddenAuthorItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "EmptySlotItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModioReportReasonButtonController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModioReportController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModioToolTipInMenu": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "UninstallConfirmationPopupController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "gameuiModLogoInfoReceivedCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModioUpdateModsPopupController": {
+  "audioMetadataName": {
    "type": "CName",
    "storage": "string"
   },
@@ -3593,6 +4025,386 @@
    "storage": "uint64"
   },
   "introAnimationName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "outroAnimationName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "OutdatedModPanel": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModActionRequiredTypeInfoController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiAllLanguagesCheckboxCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "AnimatedListItemController": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModMenuSearchBarController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "MatureContentCheckbox": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "LikedFilterCheckbox": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "SelectedFilterGroup": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "filterModsMenuModPicker": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "browserModsMenuModPicker": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModPaginationArrowController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ShowFilterButton": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModSortingDropdownListController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "inkBoolCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiReceivedHiddenModsListCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiSendModGridInfoCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiMenuIntCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiMenuIntIntCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiFilterTagsReceivedCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiSendSelectedModInfoCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiUpdatePageLayoutCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiSendProcessedModProgressInfoCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiRequestMediaForWidgetCallback": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiSendModUpdateVerificationInfo": {
+  "callbackName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "BrowserModsMenuGameController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "ModItemDownloadProgressBarController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModEntryItem": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "FilterIconItem": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "currentTexturePart": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "CarouselArrowController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModioGalleryPreviewImageController": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "SubscribeToModButtonController": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "LikeButtonController": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "FromAuthorButtonController": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "MoreOptionsButtonController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "MoreOptionDropdownElementController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "MoreOptionsDropdownListController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModPanelDownloadProgressBarController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModDetailsItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "PageSelectorItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModioToolTipController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModSortingDropdownElementController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ModSortingDropdownButtonController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "LanguageCheckbox": {
+  "animOutName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "animPulseName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "LanguageDropdownCheckboxElementController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "LanguageDropdownButtonController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "TagWidgetItem": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "LanguageDropdownElementController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "SelectedFilterItem": {
+  "audioMetadataName": {
    "type": "CName",
    "storage": "string"
   }
@@ -3605,6 +4417,62 @@
   "elementRecordID": {
    "type": "TweakDBID",
    "storage": "uint64"
+  }
+ },
+ "PitchEulaGameController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "contentTextLocKey": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "PitchMenuGameController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "PitchSignInController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "SignInQrCodeController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "PitchTelemetryMenuGameController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "PitchSelectorControllerBool": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
   }
  },
  "gameuiPreGameMenuGameController": {
@@ -3669,13 +4537,7 @@
    "storage": "string"
   }
  },
- "SignInQrCodeController": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "ExpansionBannerController": {
+ "gameuiGameVersionTextController": {
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
@@ -3687,14 +4549,30 @@
    "storage": "string"
   }
  },
- "gameuiGameVersionTextController": {
+ "GogUserDisplayController": {
   "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "ExpansionBannerController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiSendModInfoToUpdateCallback": {
+  "callbackName": {
    "type": "CName",
    "storage": "string"
   }
  },
  "SingleplayerMenuGameController": {
   "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "contentTextLocKey": {
    "type": "CName",
    "storage": "string"
   },
@@ -3721,14 +4599,32 @@
    "storage": "string"
   }
  },
+ "TrophyTooltipController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "gameuiInGameMenuGameController": {
   "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "displayInputSettingVarName": {
    "type": "CName",
    "storage": "string"
   },
   "elementRecordID": {
    "type": "TweakDBID",
    "storage": "uint64"
+  },
+  "inputSettingGroupName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "inputSettingVarName": {
+   "type": "CName",
+   "storage": "string"
   }
  },
  "gameuiGarmentSwitchEffectController": {
@@ -4121,6 +5017,10 @@
    "storage": "uint64"
   },
   "listContainerId": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "nintendoSwitchInputLibraryId": {
    "type": "CName",
    "storage": "string"
   },
@@ -4557,47 +5457,7 @@
    "storage": "uint64"
   }
  },
- "CyberwareInventoryMiniGrid": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "onRealeaseCallbackName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkRadialWipeEffect": {
-  "effectName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
  "RipperdocInventoryItem": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "RipperdocCwPreviewItemController": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "RipperdocPerkController": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "RipperdocShardController": {
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "RipperdocNewMeterBar": {
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
@@ -4744,6 +5604,18 @@
    "type": "CName",
    "storage": "string"
   },
+  "c_maxMonitorBrightness": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "c_minMonitorBrightness": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "c_paperWhiteLevel": {
+   "type": "CName",
+   "storage": "string"
+  },
   "DepotPath": {
    "type": "ResourcePath",
    "storage": "string"
@@ -4765,18 +5637,6 @@
    "storage": "string"
   },
   "s_maxBrightnessGroup": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "s_paperWhiteGroup": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "s_saturationGroup": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "s_toneMappingeGroup": {
    "type": "CName",
    "storage": "string"
   }
@@ -4843,6 +5703,10 @@
  },
  "SettingsMainGameController": {
   "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "currentSelectLanguage": {
    "type": "CName",
    "storage": "string"
   },
@@ -4945,6 +5809,38 @@
   "varName": {
    "type": "CName",
    "storage": "string"
+  }
+ },
+ "SettingsSelectorControllerButton": {
+  "additionalText": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "settingsButtonType": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "varGroupPath": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "varName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "SettingsTakeoutController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
   }
  },
  "inkSplashScreenLoadingScreenLogicController": {
@@ -5105,6 +6001,16 @@
    "storage": "string"
   }
  },
+ "inkBasePanelWidget": {
+  "name": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "state": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "inkanimSequence": {
   "name": {
    "type": "CName",
@@ -5144,6 +6050,10 @@
   }
  },
  "gameuiWardrobeSetPreviewGameController": {
+  "animName": {
+   "type": "CName",
+   "storage": "string"
+  },
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
@@ -5547,6 +6457,48 @@
   "audioMetadataName": {
    "type": "CName",
    "storage": "string"
+  }
+ },
+ "gameuiHUDCyberwareInfoGameController": {
+  "activateAnimName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "activatePopupAnimName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "deactivateAnimName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "deactivatePopupAnimName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  },
+  "fact": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "hideAnimationName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "showAnimationName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "isFactReversed": {
+   "type": "Bool",
+   "storage": null
   }
  },
  "inkPointCloudEffect": {
@@ -8321,6 +9273,16 @@
    "storage": "string"
   }
  },
+ "GlamdocConfirmationPopup": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
  "ItemLog": {
   "audioMetadataName": {
    "type": "CName",
@@ -8837,6 +9799,30 @@
   "elementRecordID": {
    "type": "TweakDBID",
    "storage": "uint64"
+  },
+  "fullscreenButtonContainerWidgetPath": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "TwintoneDeleteOneTimeRewardGameController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  }
+ },
+ "UniqueTemplateData": {
+  "recordId": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  },
+  "twintoneModelName": {
+   "type": "CName",
+   "storage": "string"
   }
  },
  "VehicleSummonWidgetGameController": {
@@ -8885,16 +9871,6 @@
    "storage": "uint64"
   },
   "introAnimation": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "UniqueTemplateData": {
-  "recordId": {
-   "type": "TweakDBID",
-   "storage": "uint64"
-  },
-  "twintoneModelName": {
    "type": "CName",
    "storage": "string"
   }
@@ -9347,6 +10323,38 @@
    "storage": "string"
   }
  },
+ "EmporiumPatternTutorialPanelGameController": {
+  "audioMetadataName": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "elementRecordID": {
+   "type": "TweakDBID",
+   "storage": "uint64"
+  },
+  "introAnimationName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiInputHintData": {
+  "action": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "groupId": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "source": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "tutorialAction": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "RadialAnimData": {
   "cycle_in": {
    "type": "CName",
@@ -9367,24 +10375,6 @@
  },
  "PointerController": {
   "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "gameuiInputHintData": {
-  "action": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "groupId": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "source": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "tutorialAction": {
    "type": "CName",
    "storage": "string"
   }
@@ -12303,44 +13293,6 @@
    "storage": "string"
   }
  },
- "gameuiHUDCyberwareInfoGameController": {
-  "activateAnimName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "activatePopupAnimName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "audioMetadataName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "deactivateAnimName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "deactivatePopupAnimName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "elementRecordID": {
-   "type": "TweakDBID",
-   "storage": "uint64"
-  },
-  "fact": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "hideAnimationName": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "showAnimationName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
  "SegmentedBossHealthBarGameController": {
   "audioMetadataName": {
    "type": "CName",
@@ -12897,6 +13849,12 @@
    "storage": "string"
   }
  },
+ "inkanimChangeTexturePartEvent": {
+  "imageTexturePartName": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
  "inkanimExecuteControllerFunctionEvent": {
   "controllerType": {
    "type": "CName",
@@ -12931,12 +13889,6 @@
  },
  "inkanimPlayAnimEvent": {
   "animName": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
- "inkanimChangeTexturePartEvent": {
-  "imageTexturePartName": {
    "type": "CName",
    "storage": "string"
   }
@@ -13353,16 +14305,6 @@
    "storage": "string"
   }
  },
- "gameuiOptionsGroup": {
-  "name": {
-   "type": "CName",
-   "storage": "string"
-  },
-  "options": {
-   "type": "CName",
-   "storage": "string"
-  }
- },
  "gameuiSwitcherInfo": {
   "link": {
    "type": "CName",
@@ -13383,6 +14325,16 @@
  },
  "gameuiSwitcherOption": {
   "names": {
+   "type": "CName",
+   "storage": "string"
+  }
+ },
+ "gameuiOptionsGroup": {
+  "name": {
+   "type": "CName",
+   "storage": "string"
+  },
+  "options": {
    "type": "CName",
    "storage": "string"
   }

@@ -18,6 +18,23 @@
   "gameController": null,
   "rootResolution": "UltraHD_3840_2160"
  },
+ "inkanimPlaybackOptions": {
+  "applyCustomTimeDilation": 0,
+  "customTimeDilation": 1,
+  "dependsOnTimeDilation": 0,
+  "executionDelay": 0,
+  "fromMarker": "None",
+  "loopCounter": 0,
+  "loopInfinite": 0,
+  "loopType": "None",
+  "oneSegment": 0,
+  "pauseInPhotoMode": 0,
+  "playReversed": 0,
+  "toMarker": "None"
+ },
+ "entEntityID": {
+  "hash": "0"
+ },
  "inkCanvasWidget": {
   "affectsLayoutWhenHidden": 0,
   "canSupportFocus": 0,
@@ -129,106 +146,6 @@
   "verticalTileCrop": 0,
   "visible": 1
  },
- "inkPropertyBinding": {
-  "propertyName": "tintColor"
- },
- "inkMaskEffect": {
-  "angle": 0,
-  "effectName": "Mask_0",
-  "invert": 0,
-  "isEnabled": 1,
-  "opacity": 1
- },
- "inkTextWidget": {
-  "affectsLayoutWhenHidden": 0,
-  "aligmentConverted": 0,
-  "canSupportFocus": 0,
-  "contentHAlign": "Fill",
-  "contentVAlign": "Fill",
-  "effects": [],
-  "fitToContent": 1,
-  "font": null,
-  "isInteractive": 0,
-  "justification": "Left",
-  "letterCase": "OriginalCase",
-  "lineHeightPercentage": 1,
-  "lockFontInGame": 0,
-  "opacity": 1,
-  "renderTransform": {
-   "$type": "inkUITransform",
-   "rotation": 0,
-   "scale": {
-    "$type": "Vector2",
-    "X": 1,
-    "Y": 1
-   },
-   "shear": {
-    "$type": "Vector2",
-    "X": 0,
-    "Y": 0
-   },
-   "translation": {
-    "$type": "Vector2",
-    "X": 0,
-    "Y": 0
-   }
-  },
-  "renderTransformPivot": {
-   "$type": "Vector2",
-   "X": 0.5,
-   "Y": 0.5
-  },
-  "scrollDelay": 30,
-  "scrollTextSpeed": 0.200000003,
-  "secondaryControllers": [],
-  "size": {
-   "$type": "Vector2",
-   "X": 100,
-   "Y": 32
-  },
-  "state": "Default",
-  "style": null,
-  "textHorizontalAlignment": "Left",
-  "textIdKey": "None",
-  "textOverflowPolicy": "None",
-  "textVerticalAlignment": "Top",
-  "tracking": 0,
-  "visible": 1,
-  "wrappingInfo": {
-   "$type": "textWrappingInfo",
-   "autoWrappingEnabled": 0,
-   "forceMinimumWidthToWrappingAtPosition": 0,
-   "wrappingAtPosition": 0,
-   "wrappingPolicy": "Default"
-  }
- },
- "textWrappingInfo": {
-  "autoWrappingEnabled": 0,
-  "forceMinimumWidthToWrappingAtPosition": 0,
-  "wrappingAtPosition": 0,
-  "wrappingPolicy": "Default"
- },
- "inkWidgetBackendData": {
-  "boundLibraryItemName": "None",
-  "isHiddenInEditor": 0,
-  "isLocked": 0
- },
- "inkanimPlaybackOptions": {
-  "applyCustomTimeDilation": 0,
-  "customTimeDilation": 1,
-  "dependsOnTimeDilation": 0,
-  "executionDelay": 0,
-  "fromMarker": "None",
-  "loopCounter": 0,
-  "loopInfinite": 0,
-  "loopType": "None",
-  "oneSegment": 0,
-  "playReversed": 0,
-  "toMarker": "None"
- },
- "entEntityID": {
-  "hash": "0"
- },
  "inkColorCorrectionEffect": {
   "contrast": 1,
   "effectName": "ColorCorrection_0",
@@ -316,6 +233,77 @@
    "Red": 1
   },
   "visible": 1
+ },
+ "inkTextWidget": {
+  "affectsLayoutWhenHidden": 0,
+  "aligmentConverted": 0,
+  "canSupportFocus": 0,
+  "contentHAlign": "Fill",
+  "contentVAlign": "Fill",
+  "effects": [],
+  "fitToContent": 1,
+  "font": null,
+  "isInteractive": 0,
+  "justification": "Left",
+  "letterCase": "OriginalCase",
+  "lineHeightPercentage": 1,
+  "lockFontInGame": 0,
+  "opacity": 1,
+  "renderTransform": {
+   "$type": "inkUITransform",
+   "rotation": 0,
+   "scale": {
+    "$type": "Vector2",
+    "X": 1,
+    "Y": 1
+   },
+   "shear": {
+    "$type": "Vector2",
+    "X": 0,
+    "Y": 0
+   },
+   "translation": {
+    "$type": "Vector2",
+    "X": 0,
+    "Y": 0
+   }
+  },
+  "renderTransformPivot": {
+   "$type": "Vector2",
+   "X": 0.5,
+   "Y": 0.5
+  },
+  "scrollDelay": 30,
+  "scrollTextSpeed": 0.200000003,
+  "secondaryControllers": [],
+  "size": {
+   "$type": "Vector2",
+   "X": 100,
+   "Y": 32
+  },
+  "state": "Default",
+  "textHorizontalAlignment": "Left",
+  "textIdKey": "None",
+  "textOverflowPolicy": "None",
+  "textVerticalAlignment": "Top",
+  "tracking": 0,
+  "visible": 1,
+  "wrappingInfo": {
+   "$type": "textWrappingInfo",
+   "autoWrappingEnabled": 0,
+   "forceMinimumWidthToWrappingAtPosition": 0,
+   "wrappingAtPosition": 0,
+   "wrappingPolicy": "Default"
+  }
+ },
+ "textWrappingInfo": {
+  "autoWrappingEnabled": 0,
+  "forceMinimumWidthToWrappingAtPosition": 0,
+  "wrappingAtPosition": 0,
+  "wrappingPolicy": "Default"
+ },
+ "inkPropertyBinding": {
+  "propertyName": "tintColor"
  },
  "inkRichTextBoxWidget": {
   "affectsLayoutWhenHidden": 0,
@@ -461,9 +449,15 @@
    "loopInfinite": 0,
    "loopType": "None",
    "oneSegment": 0,
+   "pauseInPhotoMode": 0,
    "playReversed": 0,
    "toMarker": "None"
   }
+ },
+ "inkWidgetBackendData": {
+  "boundLibraryItemName": "None",
+  "isHiddenInEditor": 0,
+  "isLocked": 0
  },
  "inkFlexWidget": {
   "affectsLayoutWhenHidden": 0,
@@ -926,11 +920,10 @@
   }
  },
  "inkEmptyCallback": {
-  "callbackName": "None",
   "listeners": []
  },
  "gameuiHoldIndicatorProgressCallback": {
-  "callbackName": "None",
+  "callbackName": "OnHoldProgress",
   "listeners": []
  },
  "inkScanlineWipeEffect": {
@@ -945,17 +938,17 @@
   },
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -965,27 +958,27 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "Deselected": {
    "$type": "inkVirtualCompoundItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnDeselected",
    "listeners": []
   },
   "Selected": {
    "$type": "inkVirtualCompoundItemSelectControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnSelected",
    "listeners": []
   },
   "ToggledOff": {
    "$type": "inkVirtualCompoundItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggledOff",
    "listeners": []
   },
   "ToggledOn": {
    "$type": "inkVirtualCompoundItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggledOn",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -1006,19 +999,18 @@
   "wrappedData": null
  },
  "inkVirtualCompoundItemControllerCallback": {
-  "callbackName": "None",
   "listeners": []
  },
  "inkButtonClickCallback": {
-  "callbackName": "None",
+  "callbackName": "OnButtonClick",
   "listeners": []
  },
  "inkButtonHoldCompleteCallback": {
-  "callbackName": "None",
+  "callbackName": "OnButtonHoldComplete",
   "listeners": []
  },
  "inkButtonProgressChangedCallback": {
-  "callbackName": "None",
+  "callbackName": "OnButtonHoldProgressChanged",
   "listeners": []
  },
  "inkButtonSelectionCallback": {
@@ -1026,11 +1018,11 @@
   "listeners": []
  },
  "inkButtonStateChangeCallback": {
-  "callbackName": "None",
+  "callbackName": "OnButtonStateChanged",
   "listeners": []
  },
  "inkVirtualCompoundItemSelectControllerCallback": {
-  "callbackName": "None",
+  "callbackName": "OnSelected",
   "listeners": []
  },
  "gameInventoryItemData": {
@@ -1039,6 +1031,7 @@
   "Ammo": 0,
   "Attachments": [],
   "BuyPrice": 0,
+  "CanDualWield": 0,
   "CategoryName": "",
   "ComparedQuality": "Invalid",
   "DamageType": "Invalid",
@@ -1143,6 +1136,44 @@
   "QuestItem": 0,
   "Weight": 0
  },
+ "inkButtonController": {
+  "ButtonClick": {
+   "$type": "inkButtonClickCallback",
+   "callbackName": "OnButtonClick",
+   "listeners": []
+  },
+  "ButtonHoldComplete": {
+   "$type": "inkButtonHoldCompleteCallback",
+   "callbackName": "OnButtonHoldComplete",
+   "listeners": []
+  },
+  "ButtonHoldProgressChanged": {
+   "$type": "inkButtonProgressChangedCallback",
+   "callbackName": "OnButtonHoldProgressChanged",
+   "listeners": []
+  },
+  "ButtonSelectionChanged": {
+   "$type": "inkButtonSelectionCallback",
+   "callbackName": "None",
+   "listeners": []
+  },
+  "ButtonStateChanged": {
+   "$type": "inkButtonStateChangeCallback",
+   "callbackName": "OnButtonStateChanged",
+   "listeners": []
+  },
+  "audioMetadataName": "None",
+  "autoUpdateWidgetState": 0,
+  "canHold": 0,
+  "isNavigalbe": 1,
+  "selectable": 0,
+  "selected": 0,
+  "shouldUpdateScrollController": 0,
+  "supportsHoldInput": 1
+ },
+ "characterCreationBodyMorphOptionSelectorButton": {
+  "audioMetadataName": "None"
+ },
  "inkUniformGridWidget": {
   "affectsLayoutWhenHidden": 0,
   "backendData": null,
@@ -1222,6 +1253,7 @@
    "widget": null
   },
   "backgroundFrames": [],
+  "canCycleWeapons": 0,
   "comparisionArrow": {
    "$type": "inkWidgetReference",
    "widget": null
@@ -1237,6 +1269,15 @@
   "delayProxy": null,
   "disableItemCounter": 0,
   "displayContextData": null,
+  "dropQueue": [],
+  "dualWieldPrimaryWeaponIcon": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "dualWieldSecondaryWeaponIcon": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
   "emptyImage": "None",
   "emptyImageAtlas": "",
   "emptySlotImage": "None",
@@ -1268,6 +1309,10 @@
    "$type": "inkWidgetReference",
    "widget": null
   },
+  "inactiveDualWieldIcon": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
   "inventoryDataManager": null,
   "inventoryScriptableSystem": null,
   "isBound": 0,
@@ -1275,6 +1320,7 @@
   "isCyberwarePreviewInInventory": 0,
   "isDLCNewItem": 0,
   "isEnoughMoney": 0,
+  "isHoveringArrow": 0,
   "isLocked": 0,
   "isNavigalbe": 1,
   "isNew": 0,
@@ -1346,6 +1392,10 @@
    "$type": "inkWidgetReference",
    "widget": null
   },
+  "primaryWeaponOnlyEquippedIcon": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
   "rarityCommonWrapper": {
    "$type": "inkWidgetReference",
    "widget": null
@@ -1362,6 +1412,7 @@
   },
   "selectedCWProxy": null,
   "shouldUpdateScrollController": 1,
+  "showArrows": 0,
   "showWhenCyberwareInInventory": [],
   "silencerIcon": {
    "$type": "inkWidgetReference",
@@ -1371,6 +1422,19 @@
   "slotIndex": 0,
   "slotName": "",
   "supportsHoldInput": 0,
+  "switchToPrimaryArrow": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "switchToPrimaryArrowController": null,
+  "switchToSecondaryArrow": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "switchToSecondaryArrowController": null,
+  "tapCount": 0,
+  "toggleToPrimary": 0,
+  "toggleToSecondary": 0,
   "tooltipData": null,
   "transmogContainer": {
    "$type": "inkCompoundWidgetReference",
@@ -1400,7 +1464,6 @@
    "widget": null
   },
   "wardrobeOutfitIndex": -1,
-  "weaponAttachmentsDisplay": [],
   "weaponSpecyficModsRoot": {
    "$type": "inkCompoundWidgetReference",
    "widget": null
@@ -1425,41 +1488,6 @@
    "widget": null
   },
   "type": "New"
- },
- "inkButtonController": {
-  "ButtonClick": {
-   "$type": "inkButtonClickCallback",
-   "callbackName": "None",
-   "listeners": []
-  },
-  "ButtonHoldComplete": {
-   "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
-   "listeners": []
-  },
-  "ButtonHoldProgressChanged": {
-   "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
-   "listeners": []
-  },
-  "ButtonSelectionChanged": {
-   "$type": "inkButtonSelectionCallback",
-   "callbackName": "None",
-   "listeners": []
-  },
-  "ButtonStateChanged": {
-   "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
-   "listeners": []
-  },
-  "audioMetadataName": "None",
-  "autoUpdateWidgetState": 0,
-  "canHold": 0,
-  "isNavigalbe": 1,
-  "selectable": 0,
-  "selected": 0,
-  "shouldUpdateScrollController": 0,
-  "supportsHoldInput": 1
  },
  "TransparencyAnimationButtonView": {
   "AnimationProxies": [],
@@ -1507,6 +1535,7 @@
   "delayProxy": null,
   "disableItemCounter": 0,
   "displayContextData": null,
+  "dropQueue": [],
   "emptyImage": "None",
   "emptyImageAtlas": "",
   "emptySlotImage": "None",
@@ -1677,6 +1706,7 @@
   },
   "slotName": "",
   "supportsHoldInput": 1,
+  "tapCount": 0,
   "tooltipData": null,
   "transmogContainer": {
    "$type": "inkCompoundWidgetReference",
@@ -1726,7 +1756,7 @@
   "progressController": null
  },
  "inkToggleChangedCallback": {
-  "callbackName": "None",
+  "callbackName": "OnToggleChanged",
   "listeners": []
  },
  "inkShapeWidget": {
@@ -1834,17 +1864,17 @@
  "ProficiencyTabButtonController": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -1854,12 +1884,12 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "ToggleChanged": {
    "$type": "inkToggleChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggleChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -1894,6 +1924,7 @@
    "loopInfinite": 0,
    "loopType": "None",
    "oneSegment": 0,
+   "pauseInPhotoMode": 0,
    "playReversed": 0,
    "toMarker": "None"
   },
@@ -2001,9 +2032,29 @@
   "targetValue": 100,
   "useDefaultAnimation": 0
  },
+ "CrafringMaterialItemController": {
+  "ButtonController": null,
+  "audioMetadataName": "None",
+  "data": null,
+  "hideIfZero": 0,
+  "hovered": 0,
+  "isCollapsed": 0,
+  "lastState": "None",
+  "quantity": 0,
+  "shouldBeHighlighted": 0,
+  "shouldUpdateScrollController": 0,
+  "useSimpleFromat": 0
+ },
  "inkLinearWipeEffect": {
   "effectName": "LinearWipe_0",
   "isEnabled": 1
+ },
+ "inkMaskEffect": {
+  "angle": 0,
+  "effectName": "Mask_0",
+  "invert": 0,
+  "isEnabled": 1,
+  "opacity": 1
  },
  "NewItemTooltipStatBarController": {
   "audioMetadataName": "None",
@@ -2131,12 +2182,10 @@
  },
  "inkColorFillEffect": {
   "colorA": 0,
-  "colorG": 255,
   "effectName": "ColorFill_0",
   "isEnabled": 1
  },
  "inkListItemControllerCallback": {
-  "callbackName": "None",
   "listeners": []
  },
  "inkLanguageSpecificImageController": {
@@ -2207,7 +2256,7 @@
   "HACK_isDisabledForHDRCalibrationScreen": 0,
   "SliderHandleReleased": {
    "$type": "inkSliderControllerHandleReleasedCallback",
-   "callbackName": "None",
+   "callbackName": "OnSliderHandleReleased",
    "listeners": []
   },
   "SliderInput": {
@@ -2217,7 +2266,7 @@
   },
   "SliderValueChanged": {
    "$type": "inkSliderControllerValueChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnSliderValueChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -2258,7 +2307,7 @@
   "step": 1
  },
  "inkSliderControllerHandleReleasedCallback": {
-  "callbackName": "None",
+  "callbackName": "OnSliderHandleReleased",
   "listeners": []
  },
  "inkSliderControllerInputCallback": {
@@ -2266,7 +2315,7 @@
   "listeners": []
  },
  "inkSliderControllerValueChangeCallback": {
-  "callbackName": "None",
+  "callbackName": "OnSliderValueChanged",
   "listeners": []
  },
  "inkScrollController": {
@@ -2284,6 +2333,7 @@
    "widget": null
   },
   "position": 0,
+  "resetToDesiredOnSetup": 1,
   "scrollSpeedGamepad": 75,
   "scrollSpeedMouse": 75,
   "useGlobalInput": 0
@@ -2357,20 +2407,20 @@
  "inkListController": {
   "ItemActivated": {
    "$type": "inkListControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemActivated",
    "listeners": []
   },
   "ItemSelected": {
    "$type": "inkListControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemSelected",
    "listeners": []
   },
   "audioMetadataName": "None",
-  "beginToggled": 0,
+  "beginToggled": 1,
   "cycledNavigation": 1
  },
  "inkListControllerCallback": {
-  "callbackName": "None",
+  "callbackName": "OnItemActivated",
   "listeners": []
  },
  "inkVirtualCompoundWidget": {
@@ -2428,7 +2478,7 @@
   "visible": 1
  },
  "inkVirtualCompoundControllerCallback": {
-  "callbackName": "None",
+  "callbackName": "OnItemActivated",
   "listeners": []
  },
  "ListItemStateMapper": {
@@ -2449,7 +2499,7 @@
   "TooltipsManager": null,
   "ValueChanged": {
    "$type": "inkRadioGroupChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnValueChanged",
    "listeners": []
   },
   "alwaysToggled": 1,
@@ -2459,7 +2509,7 @@
   "toggles": []
  },
  "inkRadioGroupChangedCallback": {
-  "callbackName": "None",
+  "callbackName": "OnValueChanged",
   "listeners": []
  },
  "DropdownListController": {
@@ -2476,7 +2526,7 @@
   "TooltipsManager": null,
   "ValueChanged": {
    "$type": "inkRadioGroupChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnValueChanged",
    "listeners": []
   },
   "alwaysToggled": 1,
@@ -2489,17 +2539,17 @@
  "inkVirtualGridController": {
   "AllElementsSpawned": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnAllElementsSpawned",
    "listeners": []
   },
   "ItemActivated": {
    "$type": "inkVirtualCompoundControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemActivated",
    "listeners": []
   },
   "ItemSelected": {
    "$type": "inkVirtualCompoundControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemSelected",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -2533,6 +2583,7 @@
   "transitionDelay": 0.5
  },
  "gameuiPuppetPreviewCameraSetup": {
+  "cameraZoom": -1,
   "interpolationTime": 1
  },
  "gameuiCreditsSectionController": {
@@ -2581,6 +2632,10 @@
   "headers": [],
   "selectedHeader": null
  },
+ "gameuiLoadUISendModInfoToUpdateCallback": {
+  "callbackName": "OnNeedToDisplayLoadMenuUpdateModsPopup",
+  "listeners": []
+ },
  "inkTextOffsetAnimationController": {
   "animationName": "None",
   "audioMetadataName": "None",
@@ -2591,9 +2646,6 @@
   "startValue": 0,
   "timeToSkip": 0.0500000007,
   "useDefaultAnimation": 0
- },
- "characterCreationBodyMorphOptionSelectorButton": {
-  "audioMetadataName": "None"
  },
  "LoadingScreenProgressBarController": {
   "audioMetadataName": "None",
@@ -2607,6 +2659,79 @@
   "onPressKey": "None",
   "onReleaseKey": "None",
   "widgetAudioName": "Button"
+ },
+ "CyberwarePreviewSettings": {
+  "apperanceCameraLocation": "UIWardrobePreview",
+  "femaleColorCustomizationCameraLocation": "UIWardrobePreview",
+  "maleColorCustomizationCameraLocation": "UIWardrobePreview"
+ },
+ "CyberwareInventoryMiniGrid": {
+  "audioMetadataName": "None",
+  "displayContext": null,
+  "equipArea": "AbilityCW",
+  "gridData": [],
+  "iconData": null,
+  "isLeftAligned": 0,
+  "isNew": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "labelAnimation": null,
+  "labelPulse": null,
+  "margin": {
+   "$type": "inkMargin",
+   "bottom": 0,
+   "left": 0,
+   "right": 0,
+   "top": 0
+  },
+  "marginAnimation": null,
+  "minigridAnimation": null,
+  "onRealeaseCallbackName": "None",
+  "opacityAnimation": null,
+  "parent": {
+   "$type": "inkCompoundWidgetReference",
+   "widget": null
+  },
+  "parentObject": null,
+  "player": null,
+  "root": null,
+  "screen": "Invalid",
+  "selectedSlotIndex": 0,
+  "targetMargin": {
+   "$type": "inkMargin",
+   "bottom": 0,
+   "left": 0,
+   "right": 0,
+   "top": 0
+  }
+ },
+ "inkRadialWipeEffect": {
+  "effectName": "RadialWipe_0",
+  "isEnabled": 1
+ },
+ "RipperdocCwPreviewItemController": {
+  "audioMetadataName": "None",
+  "root": null
+ },
+ "gameuiTutorialArea": {
+  "audioMetadataName": "None"
+ },
+ "RipperdocNewMeterBar": {
+  "audioMetadataName": "None",
+  "meterWidth": 0,
+  "overchargeHighlight": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "pulse": null,
+  "root": null,
+  "sizeAnimation": null
+ },
+ "inkBoxBlurEffect": {
+  "blurDimension": "Horizontal",
+  "effectName": "BoxBlur_0",
+  "isEnabled": 1
  },
  "gameuiHackingMinigameGameController": {
   "TooltipsManager": null,
@@ -2632,9 +2757,6 @@
   "audioMetadataName": "None",
   "delayDuration": 0.5,
   "trap": null
- },
- "gameuiTutorialArea": {
-  "audioMetadataName": "None"
  },
  "AutoplayVideoController": {
   "audioMetadataName": "None"
@@ -2741,7 +2863,7 @@
  "hubSelectorController": {
   "SelectionChanged": {
    "$type": "inkSelectionChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnSelectionChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -2764,7 +2886,7 @@
   "values": []
  },
  "inkSelectionChangeCallback": {
-  "callbackName": "None",
+  "callbackName": "OnSelectionChanged",
   "listeners": []
  },
  "inkGradientWidget": {
@@ -2851,6 +2973,7 @@
   "isDimmed": 0,
   "isHyperlink": 0,
   "isPanelShown": 0,
+  "isTapped": 0,
   "itemHovered": 0,
   "levelFlag": {
    "$type": "inkWidgetReference",
@@ -2930,17 +3053,17 @@
  "UINotification": {
   "ItemChanged": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemChanged",
    "listeners": []
   },
   "NotificationPaused": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnNotificationPaused",
    "listeners": []
   },
   "NotificationResumed": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnNotificationResumed",
    "listeners": []
   },
   "actionLabelRef": {
@@ -3038,17 +3161,17 @@
  "inkGridController": {
   "AllElementsSpawned": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnAllElementsSpawned",
    "listeners": []
   },
   "ItemActivated": {
    "$type": "inkVirtualCompoundControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemActivated",
    "listeners": []
   },
   "ItemSelected": {
    "$type": "inkVirtualCompoundControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemSelected",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -3097,6 +3220,24 @@
   }
  },
  "gameuiInventoryPuppetPreviewGameController": {
+  "animLib": {
+   "$type": "inkWidgetLibraryReference",
+   "widgetItem": "None",
+   "widgetLibrary": {
+    "$type": "inkWidgetLibraryResourceWrapper",
+    "library": {
+     "DepotPath": {
+      "$t": "ResourcePath",
+      "$v": "0",
+      "$s": "uint64"
+     },
+     "Flags": "Soft"
+    }
+   }
+  },
+  "animName": "None",
+  "animProxy": null,
+  "animRoot": null,
   "audioMetadataName": "None",
   "baseEventDispatcher": null,
   "collider": {
@@ -3104,6 +3245,10 @@
    "widget": null
   },
   "elementRecordID": "0",
+  "image": {
+   "$type": "inkImageWidgetReference",
+   "widget": null
+  },
   "inputDisabled": 0,
   "isRotatable": 1,
   "maxMousePointerOffset": 40,
@@ -3114,13 +3259,10 @@
   "yawDefault": -125,
   "yawSpeed": 1.25
  },
- "inkBoxBlurEffect": {
-  "blurDimension": "Horizontal",
-  "effectName": "BoxBlur_0",
-  "isEnabled": 1
- },
  "inkTextInputWidget": {
   "affectsLayoutWhenHidden": 0,
+  "aligmentConverted": 0,
+  "backendData": null,
   "canSupportFocus": 1,
   "contentHAlign": "Fill",
   "contentVAlign": "Fill",
@@ -3129,6 +3271,7 @@
   "font": null,
   "isInteractive": 1,
   "justification": "Left",
+  "letterCase": "OriginalCase",
   "lineHeightPercentage": 1,
   "lockFontInGame": 0,
   "logicController": null,
@@ -3184,17 +3327,17 @@
  "characterCreationNavigationBtn": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -3204,7 +3347,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -3238,17 +3381,17 @@
  "characterCreationLifePathBtn": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -3258,7 +3401,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "animationProxy": null,
@@ -3290,6 +3433,161 @@
    "widget": null
   }
  },
+ "GogContainerController": {
+  "audioMetadataName": "None"
+ },
+ "ModsMenuColorsNames": {
+  "activeBlueName": "MainColors.ActiveBlue",
+  "activeRedName": "MainColors.ActiveRed",
+  "darkBlueName": "MainColors.DarkBlue",
+  "darkGreyName": "MainColors.DarkGrey",
+  "darkRedName": "MainColors.DarkRed",
+  "darkerBlueName": "MainColors.DarkerBlue",
+  "darkerGreyName": "MainColors.DarkerGrey",
+  "darkerRedName": "MainColors.DarkerRed",
+  "faintBlueName": "MainColors.FaintBlue",
+  "faintRedName": "MainColors.FaintRed",
+  "frameColor": "SortButton.frameColor",
+  "fullScreenSecondaryBackground3Name": "MainColors.Fullscreen_SecondaryBackground3",
+  "fullscreenPrimaryBackgroundDarkName": "MainColors.Fullscreen_PrimaryBackgroundDark",
+  "fullscreenRedDarkBackgroundName": "MainColors.Fullscreen_RedDarkBackground",
+  "greyName": "MainColors.Grey",
+  "mediumRedName": "MainColors.MediumRed",
+  "mildBlueName": "MainColors.MildBlue",
+  "mildRedName": "MainColors.MildRed",
+  "mildYellowName": "MainColors.MildYellow",
+  "panelDarkGreyName": "MainColors.PanelDarkGrey",
+  "panelDarkRedName": "MainColors.PanelDarkRed",
+  "panelDarkYellowName": "MainColors.PanelDarkYellow",
+  "panelDarkerGreyName": "MainColors.PanelDarkerGrey",
+  "panelDarkestGreyName": "MainColors.PanelDarkestGrey",
+  "redName": "MainColors.Red",
+  "sortBackgroundColor": "SortButton.backgroundColor",
+  "supBlueName": "MainColors.SupBlue",
+  "yellowName": "MainColors.Yellow"
+ },
+ "ModioReportReasonButtonController": {
+  "audioMetadataName": "None"
+ },
+ "AnimatedListItemController": {
+  "AddedToList": {
+   "$type": "inkListItemControllerCallback",
+   "callbackName": "OnAddedToList",
+   "listeners": []
+  },
+  "ButtonClick": {
+   "$type": "inkButtonClickCallback",
+   "callbackName": "OnButtonClick",
+   "listeners": []
+  },
+  "ButtonHoldComplete": {
+   "$type": "inkButtonHoldCompleteCallback",
+   "callbackName": "OnButtonHoldComplete",
+   "listeners": []
+  },
+  "ButtonHoldProgressChanged": {
+   "$type": "inkButtonProgressChangedCallback",
+   "callbackName": "OnButtonHoldProgressChanged",
+   "listeners": []
+  },
+  "ButtonSelectionChanged": {
+   "$type": "inkButtonSelectionCallback",
+   "callbackName": "None",
+   "listeners": []
+  },
+  "ButtonStateChanged": {
+   "$type": "inkButtonStateChangeCallback",
+   "callbackName": "OnButtonStateChanged",
+   "listeners": []
+  },
+  "Deselected": {
+   "$type": "inkListItemControllerCallback",
+   "callbackName": "OnDeselected",
+   "listeners": []
+  },
+  "Selected": {
+   "$type": "inkListItemControllerCallback",
+   "callbackName": "OnSelected",
+   "listeners": []
+  },
+  "ToggledOff": {
+   "$type": "inkListItemControllerCallback",
+   "callbackName": "OnToggledOff",
+   "listeners": []
+  },
+  "ToggledOn": {
+   "$type": "inkListItemControllerCallback",
+   "callbackName": "OnToggledOn",
+   "listeners": []
+  },
+  "animHover": null,
+  "animHoverProxy": null,
+  "animOutName": "MenuButtonFadeOut",
+  "animPulse": null,
+  "animPulseName": "MenuButtonPulse",
+  "animPulseOptions": {
+   "$type": "inkanimPlaybackOptions",
+   "applyCustomTimeDilation": 0,
+   "customTimeDilation": 1,
+   "dependsOnTimeDilation": 0,
+   "executionDelay": 0,
+   "fromMarker": "None",
+   "loopCounter": 0,
+   "loopInfinite": 0,
+   "loopType": "None",
+   "oneSegment": 0,
+   "pauseInPhotoMode": 0,
+   "playReversed": 0,
+   "toMarker": "None"
+  },
+  "animPulseProxy": null,
+  "animTargetHover": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "animTargetPulse": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "animTarget_Hover": null,
+  "animTarget_Pulse": null,
+  "audioMetadataName": "None",
+  "autoUpdateWidgetState": 0,
+  "canHold": 0,
+  "hoverRootOpacity": 1,
+  "isNavigalbe": 1,
+  "labelPathRef": {
+   "$type": "inkTextWidgetReference",
+   "widget": null
+  },
+  "normalRootOpacity": 1,
+  "rootWidget": null,
+  "selectable": 0,
+  "selected": 0,
+  "shouldUpdateScrollController": 0,
+  "supportsHoldInput": 1
+ },
+ "MoreOptionDropdownElementController": {
+  "ButtonController": null,
+  "active": 0,
+  "arrow": {
+   "$type": "inkImageWidgetReference",
+   "widget": null
+  },
+  "audioMetadataName": "None",
+  "data": null,
+  "frame": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "isNavigalbe": 0,
+  "ownerMenu": null,
+  "shouldUpdateScrollController": 0,
+  "supportsHoldInput": 0
+ },
+ "gameuiGameVersionTextController": {
+  "audioMetadataName": "None"
+ },
  "InitializationSoundController": {
   "audioMetadataName": "ui_hud_popups_map",
   "initializeSoundName": "None",
@@ -3318,6 +3616,7 @@
   "dataManager": null,
   "holdStarted": 0,
   "isReversed": 0,
+  "isTapped": 0,
   "proficiencyButtonRefs": [],
   "recentlyPurchased": 0,
   "skillsLevelsContainer": {
@@ -3350,7 +3649,8 @@
   "requiredPointsText": {
    "$type": "inkTextWidgetReference",
    "widget": null
-  }
+  },
+  "tapCount": 0
  },
  "NewPerksPerkContainerLogicController": {
   "audioMetadataName": "None"
@@ -3379,17 +3679,17 @@
  "ProficiencyButtonController": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -3399,7 +3699,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -3416,17 +3716,17 @@
  "PerkDisplayController": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -3436,7 +3736,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -3475,12 +3775,12 @@
  "JournalEntriesListController": {
   "ItemActivated": {
    "$type": "inkListControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemActivated",
    "listeners": []
   },
   "ItemSelected": {
    "$type": "inkListControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemSelected",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -3521,22 +3821,22 @@
  "MessangerItemRenderer": {
   "AddedToList": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnAddedToList",
    "listeners": []
   },
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -3546,12 +3846,12 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "Deselected": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnDeselected",
    "listeners": []
   },
   "MessageBubbleBG": {
@@ -3572,17 +3872,17 @@
   },
   "Selected": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnSelected",
    "listeners": []
   },
   "ToggledOff": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggledOff",
    "listeners": []
   },
   "ToggledOn": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggledOn",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -3613,17 +3913,17 @@
  "PhotoModeToggle": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -3633,7 +3933,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "LabelWidget": {
@@ -3642,7 +3942,7 @@
   },
   "ToggleChanged": {
    "$type": "inkToggleChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggleChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -3668,7 +3968,7 @@
  "inkGenericSystemNotificationLogicController": {
   "DataSetByToken": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnDataSetByToken",
    "listeners": []
   },
   "additionalDataTextWidget": {
@@ -3693,54 +3993,6 @@
   "X": 0,
   "Y": 0
  },
- "CyberwareInventoryMiniGrid": {
-  "audioMetadataName": "None",
-  "displayContext": null,
-  "equipArea": "AbilityCW",
-  "gridData": [],
-  "isLeftAligned": 0,
-  "isNew": {
-   "$type": "inkWidgetReference",
-   "widget": null
-  },
-  "labelAnimation": null,
-  "labelPulse": null,
-  "margin": {
-   "$type": "inkMargin",
-   "bottom": 0,
-   "left": 0,
-   "right": 0,
-   "top": 0
-  },
-  "marginAnimation": null,
-  "minigridAnimation": null,
-  "onRealeaseCallbackName": "None",
-  "opacityAnimation": null,
-  "parent": {
-   "$type": "inkCompoundWidgetReference",
-   "widget": null
-  },
-  "parentObject": null,
-  "player": null,
-  "root": null,
-  "screen": "Invalid",
-  "selectedSlotIndex": 0,
-  "targetMargin": {
-   "$type": "inkMargin",
-   "bottom": 0,
-   "left": 0,
-   "right": 0,
-   "top": 0
-  }
- },
- "inkRadialWipeEffect": {
-  "effectName": "RadialWipe_0",
-  "isEnabled": 1
- },
- "RipperdocCwPreviewItemController": {
-  "audioMetadataName": "None",
-  "root": null
- },
  "SettingsCategoryController": {
   "audioMetadataName": "None"
  },
@@ -3759,6 +4011,7 @@
    "$type": "inkWidgetReference",
    "widget": null
   },
+  "interactionBlocked": 0,
   "varGroupPath": "None",
   "varName": "None"
  },
@@ -3766,6 +4019,10 @@
   "audioMetadataName": "None",
   "baseEventDispatcher": null,
   "buttonHintsController": null,
+  "commonGraphicsPanel": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
   "currentTab": 0,
   "elementRecordID": "0",
   "inputPanel": [],
@@ -3775,8 +4032,17 @@
   "inputSettingVar": null,
   "inputSettingVarName": "InputSchemesMode",
   "inputSettingsListener": null,
+  "mouserGraphicsPanel": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
+  "mouserInputPanel": {
+   "$type": "inkWidgetReference",
+   "widget": null
+  },
   "selectorCtrl": null,
-  "settings": null
+  "settings": null,
+  "settingsAvailable": 0
  },
  "SettingsSelectorControllerListString": {
   "IsPreGame": 0,
@@ -3794,28 +4060,29 @@
    "$type": "inkWidgetReference",
    "widget": null
   },
+  "interactionBlocked": 0,
   "varGroupPath": "None",
   "varName": "None"
  },
  "SettingsCategoryItem": {
   "AddedToList": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnAddedToList",
    "listeners": []
   },
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -3825,27 +4092,27 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "Deselected": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnDeselected",
    "listeners": []
   },
   "Selected": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnSelected",
    "listeners": []
   },
   "ToggledOff": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggledOff",
    "listeners": []
   },
   "ToggledOn": {
    "$type": "inkListItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggledOn",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -3889,6 +4156,7 @@
    "$type": "inkWidgetReference",
    "widget": null
   },
+  "interactionBlocked": 0,
   "newValue": 0,
   "optionSwitchHint": {
    "$type": "inkWidgetReference",
@@ -4145,17 +4413,17 @@
  "YaibaButton": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -4165,7 +4433,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -4681,17 +4949,17 @@
  "DeviceThumbnailWidgetControllerBase": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -4701,7 +4969,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -4786,17 +5054,17 @@
  "DeviceActionWidgetControllerBase": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -4806,7 +5074,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "actionData": null,
@@ -4885,17 +5153,17 @@
  "ComputerMenuButtonController": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -4905,7 +5173,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -5069,17 +5337,17 @@
  "ComputerDocumentThumbnailWidgetController": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -5089,7 +5357,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -5188,17 +5456,17 @@
  "DeviceButtonLogicControllerBase": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -5208,7 +5476,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "audioMetadataName": "None",
@@ -5467,6 +5735,7 @@
    "$type": "inkWidgetReference",
    "widget": null
   },
+  "windowAnimProxy": null,
   "windowCloseAanimation": "windowClose_16x9",
   "windowCloseButton": {
    "$type": "inkWidgetReference",
@@ -5615,6 +5884,7 @@
    "$type": "inkWidgetReference",
    "widget": null
   },
+  "windowAnimProxy": null,
   "windowCloseAanimation": "windowClose_16x9",
   "windowCloseButton": {
    "$type": "inkWidgetReference",
@@ -5675,17 +5945,17 @@
  "ImageActionButtonLogicController": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -5695,7 +5965,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "actionData": null,
@@ -5791,6 +6061,7 @@
    "loopInfinite": 0,
    "loopType": "None",
    "oneSegment": 0,
+   "pauseInPhotoMode": 0,
    "playReversed": 0,
    "toMarker": "None"
   },
@@ -5805,6 +6076,7 @@
    "loopInfinite": 0,
    "loopType": "None",
    "oneSegment": 0,
+   "pauseInPhotoMode": 0,
    "playReversed": 0,
    "toMarker": "None"
   },
@@ -5819,6 +6091,7 @@
    "loopInfinite": 0,
    "loopType": "None",
    "oneSegment": 0,
+   "pauseInPhotoMode": 0,
    "playReversed": 0,
    "toMarker": "None"
   },
@@ -5994,17 +6267,17 @@
  "JournalNotification": {
   "ItemChanged": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemChanged",
    "listeners": []
   },
   "NotificationPaused": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnNotificationPaused",
    "listeners": []
   },
   "NotificationResumed": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnNotificationResumed",
    "listeners": []
   },
   "animProxy": null,
@@ -6027,7 +6300,7 @@
  "LevelUpNotification": {
   "ItemChanged": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemChanged",
    "listeners": []
   },
   "LevelUpHolder": {
@@ -6036,12 +6309,12 @@
   },
   "NotificationPaused": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnNotificationPaused",
    "listeners": []
   },
   "NotificationResumed": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnNotificationResumed",
    "listeners": []
   },
   "PerkPreviousValue": {
@@ -6120,7 +6393,8 @@
    "secondaryColorG": 0,
    "secondaryColorR": 0
   },
-  "hasUniqueTemplate": 0
+  "hasUniqueTemplate": 0,
+  "isOneTimeReward": 0
  },
  "GenericTemplatePersistentData": {
   "lightsColorDefined": 0,
@@ -6171,17 +6445,17 @@
  "ZoneAlertNotification": {
   "ItemChanged": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemChanged",
    "listeners": []
   },
   "NotificationPaused": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnNotificationPaused",
    "listeners": []
   },
   "NotificationResumed": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnNotificationResumed",
    "listeners": []
   },
   "ZoneLabelText": {
@@ -6219,17 +6493,17 @@
  "inkVirtualListController": {
   "AllElementsSpawned": {
    "$type": "inkEmptyCallback",
-   "callbackName": "None",
+   "callbackName": "OnAllElementsSpawned",
    "listeners": []
   },
   "ItemActivated": {
    "$type": "inkVirtualCompoundControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemActivated",
    "listeners": []
   },
   "ItemSelected": {
    "$type": "inkVirtualCompoundControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnItemSelected",
    "listeners": []
   },
   "cycleNavigation": 1,
@@ -6245,17 +6519,17 @@
   },
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -6265,27 +6539,27 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "Deselected": {
    "$type": "inkVirtualCompoundItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnDeselected",
    "listeners": []
   },
   "Selected": {
    "$type": "inkVirtualCompoundItemSelectControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnSelected",
    "listeners": []
   },
   "ToggledOff": {
    "$type": "inkVirtualCompoundItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggledOff",
    "listeners": []
   },
   "ToggledOn": {
    "$type": "inkVirtualCompoundItemControllerCallback",
-   "callbackName": "None",
+   "callbackName": "OnToggledOn",
    "listeners": []
   },
   "animProxyHide": null,
@@ -6342,9 +6616,23 @@
   "adjustScale": 0,
   "adjustTranslation": 0
  },
+ "gameuiInputHintData": {
+  "action": "None",
+  "enableHoldAnimation": 0,
+  "groupId": "None",
+  "holdIndicationType": "Press",
+  "inputHintKeyCombinationType": "Or",
+  "localizedLabel": "",
+  "queuePriority": 0,
+  "sortingPriority": 0,
+  "source": "None",
+  "tutorialAction": "None",
+  "tutorialActionCount": 0
+ },
  "WeaponRadialSlot": {
   "active": "Hover",
   "blocked": "Blocked",
+  "canCycle": 0,
   "inactive": "Default",
   "index": 0,
   "targetAngle": 0,
@@ -6562,6 +6850,7 @@
    "loopInfinite": 0,
    "loopType": "None",
    "oneSegment": 0,
+   "pauseInPhotoMode": 0,
    "playReversed": 0,
    "toMarker": "None"
   },
@@ -6577,6 +6866,7 @@
    "loopInfinite": 0,
    "loopType": "None",
    "oneSegment": 0,
+   "pauseInPhotoMode": 0,
    "playReversed": 0,
    "toMarker": "None"
   },
@@ -6884,17 +7174,17 @@
  "LinkController": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -6904,7 +7194,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "IGNORED_COLOR": {
@@ -7117,17 +7407,17 @@
  "BunkerComputerButtonController": {
   "ButtonClick": {
    "$type": "inkButtonClickCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonClick",
    "listeners": []
   },
   "ButtonHoldComplete": {
    "$type": "inkButtonHoldCompleteCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldComplete",
    "listeners": []
   },
   "ButtonHoldProgressChanged": {
    "$type": "inkButtonProgressChangedCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonHoldProgressChanged",
    "listeners": []
   },
   "ButtonSelectionChanged": {
@@ -7137,7 +7427,7 @@
   },
   "ButtonStateChanged": {
    "$type": "inkButtonStateChangeCallback",
-   "callbackName": "None",
+   "callbackName": "OnButtonStateChanged",
    "listeners": []
   },
   "IGNORED_COLOR": {
@@ -7385,7 +7675,6 @@
   "mapper": null
  },
  "gameuiCharacterCustomizationOptionVersionUpdateInfo": {
-  "curDefintionName": "None",
   "optionPrereqs": [],
   "replaceCurOption": 0
  },
@@ -7397,19 +7686,23 @@
   "censorFlag": "0",
   "censorFlagAction": "Activate",
   "defaultIndex": 0,
-  "editTags": [
-   "NewGame",
-   "HairDresser",
-   "Ripperdoc"
-  ],
   "enabled": 0,
-  "hidden": 0,
-  "linkController": 1,
+  "hidden": 1,
+  "linkController": 0,
+  "localizedName": "",
   "onDeactivateActions": [],
-  "useThumbnails": 1
+  "randomizeCategory": "Body",
+  "useThumbnails": 0
  },
  "gameuiIndexedAppearanceDefinition": {
   "actions": [],
+  "color": {
+   "$type": "Color",
+   "Alpha": 0,
+   "Blue": 0,
+   "Green": 0,
+   "Red": 0
+  },
   "localizedName": "",
   "tags": {
    "$type": "redTagList",
@@ -7491,7 +7784,7 @@
   "affectedByBlackwallEffect": 0,
   "affectedByGlitchEffect": 0,
   "attachToSlot": 0,
-  "contextVisibility": "SceneDefault, SceneTier1, SceneTier2, SceneTier3, SceneTier4, SceneTier5",
+  "contextVisibility": "SceneTier4, SceneTier5, SceneTier2, SceneTier3",
   "enabled": 1,
   "hudScalingInterpolationValue": 1,
   "hudScalingMarginCorrection": {
@@ -7563,6 +7856,9 @@
   "inputContext": "None",
   "isAffectedByFadeout": 1,
   "spawnMode": "SingleAndMultiplayer"
+ },
+ "inkCreditsResource": {
+  "cookingPlatform": "PLATFORM_PC"
  },
  "inkCreditsSectionEntry": {
   "displayMode": "Basic"
