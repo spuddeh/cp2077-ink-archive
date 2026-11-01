@@ -26,7 +26,7 @@ fits together, or checking what the game ships.
 Liberty, game version 2.5. `source` records the path namespace (`base\` or `ep1\`).
 One path, `yaiba_showroom_website.inkwidget`, is provided by both a base and an EP1
 archive; the two copies parse identically, and the dump carries the one the game
-resolves to.
+resolves to. What each game version changed is in [CHANGES.md](CHANGES.md).
 
 **The extension list comes from the engine's class-to-extension registry** (WolvenKit's
 `FileTypeHelper` mirrors it). Three ink-family classes ship behind extensions that do
