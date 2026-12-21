@@ -3588,6 +3588,10 @@
  "gameuiGameVersionTextController": {
   "audioMetadataName": "None"
  },
+ "GogUserDisplayController": {
+  "audioMetadataName": "None",
+  "requestHandler": null
+ },
  "InitializationSoundController": {
   "audioMetadataName": "ui_hud_popups_map",
   "initializeSoundName": "None",

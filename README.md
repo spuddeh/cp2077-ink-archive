@@ -22,8 +22,8 @@ fits together, or checking what the game ships.
 | `charcustpreset`, `ccstate` | 8 | - | Character creator presets (`gameuiCharacterCustomization*Preset`) |
 | `inklayers`, `inktypography`, `inkmenu`, `inkfullscreencomposition`, `inkenginesettings`, `inkgamesettings` | 8 | - | Layer definitions, type scale, menu and settings resources |
 
-4,076 resources, 1,106,128 chunks, 1,177 distinct classes. Base game and Phantom
-Liberty, game version 2.5. `source` records the path namespace (`base\` or `ep1\`).
+4,076 resources, 1,106,495 chunks, 1,177 distinct classes. Base game and Phantom
+Liberty, game version 2.51. `source` records the path namespace (`base\` or `ep1\`).
 One path, `yaiba_showroom_website.inkwidget`, is provided by both a base and an EP1
 archive; the two copies parse identically, and the dump carries the one the game
 resolves to. What each game version changed is in [CHANGES.md](CHANGES.md).

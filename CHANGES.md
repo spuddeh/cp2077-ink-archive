@@ -1,7 +1,24 @@
 # What each game version changed
 
 Counts compare one build of the archive with the build before it, resource by resource. Each
-build is a tag: `v2.31.0`, `v2.5.0`.
+build is a tag: `v2.31.0`, `v2.5.0`, `v2.51.0`.
+
+## Game 2.51
+
+4,076 resources and 1,106,495 chunks, up from 1,106,128. None new, none removed, 23 changed.
+
+- **The mod.io browser** (`modio_browser_menu.inkwidget` and its animations) gains 342 chunks.
+- **Main and pause menus:** `singleplayer_menu`, `pause_menu`, `load_game_menu`, `save_game_menu`,
+  `pitch_sign_in_popup` and `telemetry_takeout_notification`.
+- **`hdr_settings.inkwidget`** is rebuilt, 516 chunks to 462.
+- **`scandetails.inkwidget`** is rebuilt, 3,401 chunks to 3,399.
+- **`itemtooltip.inkwidget`:** the authored placeholder text changes ("Level Requirement:", "Smart
+  Link cyberware required to enable smart-targeting.", "Crafting Spec"). The game replaces it at
+  runtime.
+- **The five `creditslong_ep1_*` credits files** add names to four sections.
+- **Two-chunk changes** in `general_fluff`, `crouch_indicator` (its texture part is now
+  `hud_patch_2_4_1`), `playerhealthbar`, `quest_tracker`, `hud_kurt` and
+  `tempo_singleplayermenu_todelete`, and one appearance list in `female_cco_ep1.inkcharcustomization`.
 
 ## Game 2.5 (Edgerunners 2 Update)
 

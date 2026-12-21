@@ -4,7 +4,7 @@
    stored with class defaults factored out; restore() puts them back before display,
    using the defaults table shipped in the same database. */
 
-const VERSION_LINE = "3,915 resources · 1,081,184 chunks · game 2.31";
+const VERSION_LINE = "4,076 resources · 1,106,495 chunks · game 2.51";
 const $ = (id) => document.getElementById(id);
 
 let DB = null;
